@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jalitha-supeshala.github.io/sitemap.xml
